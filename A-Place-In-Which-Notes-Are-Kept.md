@@ -15,3 +15,5 @@ If you were to be the first to fail, you'd also be the first one to learn from t
 In today's session, Shrek taught us the way of the Grand Ogre(himself) through the art of manipulation in drawing. He used himself as an example, allowing us to draw on him in different colors both big and small. He let out a mighty ogre roar, reducing the variously sized multicolored spots to nothingness. 
 
 Shrek had managed to turn back time as if life's consequences were nonexistent, teaching the class a very important lesson: "Sometimes my soon to be ogres, we must accept that people make mistakes and all of life's experiences of are sentimental in the sense that they will never happen again regardless of how hard we try to rein-act them. With that being said, you should Take A Picture."
+
+We also developed an application in which the mighty ogre king's followers tried to find and capture Shrek five times in order to become the New Shrek, and begin a new empire in the Swamp.
