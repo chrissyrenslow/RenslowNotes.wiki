@@ -10,7 +10,7 @@ The Following is The Ongoing Journey of Daily Learning, Reader Discretion is Adv
 
 If you were to be the first to fail, you'd also be the first one to learn from that experience and therefore be able to be able fix the problem/bug in a fast manner, opposed to being someone who made a basic mistake after everyone out of group of 10 did and therefore being the last person to learn from it.
 
-**Day 2: Painting Pictures Like Shrek**
+**Day 2: Shrek's Artistic Lesson**
 
 In today's session, Shrek taught us the way of the Grand Ogre(himself) through the art of manipulation in drawing. He used himself as an example, allowing us to draw on him in different colors both big and small. He let out a mighty ogre roar, reducing the variously sized multicolored spots to nothingness. 
 
