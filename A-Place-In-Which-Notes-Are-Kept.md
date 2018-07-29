@@ -28,3 +28,5 @@ Johnny Appleseed flexed on the ogre apprentices claiming that success isn't meas
 
 **Day 5: Variables and Boxes*
 Variables are just boxes that you give names to and also put value into. The value of this box is entirely based on what it's name is and come in all shapes and sizes(long and thin that handle many sequences, and some short and thick like Donkey) If you were to name your variable, Shrek, the value of that box is absolutely immeasurable to the point that the only logical conclusion is that it's worth more than the universe multiplied by Steven Hawking's Wheelchair. The common value of an average variable would be handle up to 265 bits, but Shrek would handle quintillions of bits. Quintillion as in 1,000,000,000,000,000,000. The idea of scope(information hiding) is very important to the coding world. The class is just the description, not the actual thing.
+
+**Day 6: ????**
