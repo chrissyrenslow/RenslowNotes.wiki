@@ -34,3 +34,8 @@ As Shrek opened a portal to another dimension, known to only the ogre race as H.
 
 **Day 7: Circles Aren't Round**
 What if the Sun is growing which is causing our planet to get hotter?
+
+**Day 8: Operation Dominican Republic**
+As Shrek and I traveled across the treacherous vegan homeland of the countless Urban Outfitters and Los Angeles hipsters, we spotted a sign pointed East in which it read,"DOM." I looked at Shrek's perfectly symmetrical face, asking him what DOM was or who it was? He looked at me with a calming chuckle and said, "La República Dominicana es una nación caribeña que comparte la isla de La Española con Haití al oeste. Es conocido por sus playas, resorts y golf. Su terreno comprende bosques lluviosos, sabanas y tierras altas, incluyendo Pico Duarte, la montaña más alta del Caribe. La capital, Santo Domingo, tiene puntos de referencia españoles, como la catedral gótica Primada de América, que data de hace 5 siglos en su distrito Zona Colonial."
+
+Not only did I not understand what he said, but I also became one with the Caribbean.
